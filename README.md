@@ -10,7 +10,7 @@ its own, so disk access is both enumerable and substitutable.
 ## Install
 
 ```sh
-npm install @bounded-systems/fs
+npx jsr add @bounded-systems/fs
 ```
 
 ## Usage
@@ -18,15 +18,14 @@ npm install @bounded-systems/fs
 ```ts
 import {
   defaultFileSystem,
-  statPath,
   removeFile,
   type FileSystem,
   type FileStat,
 } from "@bounded-systems/fs";
 
 // Depend on the port; default to the real filesystem.
-async function load(fs: FileSystem = defaultFileSystem) {
-  const stat: FileStat | null = await statPath(fs, "config.json");
+function load(fs: FileSystem = defaultFileSystem) {
+  const stat: FileStat | null = fs.statPath("config.json");
   // …
 }
 
