@@ -1,5 +1,11 @@
 # @bounded-systems/fs
 
+## 0.2.1
+
+### Patch Changes
+
+- eef4ca1: Document `FileStat`, `FileSystem` and `defaultFileSystem`. No code change.
+
 ## 0.2.0
 
 ### Minor Changes
